@@ -2009,4 +2009,3 @@ Use official or primary project sources and re-check them when implementation be
 
 Deliver a reliable, well-tested, production-style AIOps application and a defensible research study. The strongest outcome is not the largest number of services or the most complicated model. It is a system whose data flow is traceable, whose model claims are measurable, whose UI is fully functional, whose failure modes are understood, and whose implementation can be explained and reproduced by its author.
 
-**Build the smallest complete system first. Measure it honestly. Improve it scientifically. Keep every user-facing workflow dependable.**
